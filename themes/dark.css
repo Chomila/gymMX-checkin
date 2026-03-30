@@ -1,0 +1,30 @@
+/* GymMX – Dark theme (default) */
+:root {
+  --bg-from: #0b0f14;
+  --bg-to: #0f1620;
+  --card-bg: #111926cc;
+  --card-border: #1d2632;
+  --muted: #8aa1b1;
+  --ink: #e8f0f6;
+  --accent: #2ea37f;
+  --danger: #ff6b6b;
+  --tab-bg: #0f1520;
+  --tab-border: #243140;
+  --tab-color: #cfe0ec;
+  --tab-active-bg: #0d1822;
+  --tab-active-border: #2a8f76;
+  --input-bg: #0f1320;
+  --input-border: #253246;
+  --input-color: #e6f2ff;
+  --label-color: #cfe0ec;
+  --btn-border: #264b42;
+  --btn-from: #1b6b55;
+  --btn-to: #175646;
+  --btn-color: #eafff6;
+  --ghost-bg: #0f1520;
+  --ghost-border: #223443;
+  --hint-color: #9fb3c3;
+  --result-bg: #0d121c;
+  --result-border: #1e2a3a;
+  --sep-color: #253346;
+}

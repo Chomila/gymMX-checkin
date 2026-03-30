@@ -1,0 +1,30 @@
+/* GymMX – Arctic Frost theme */
+[data-theme="arctic-frost"] {
+  --bg-from: #dce9f0;
+  --bg-to: #c8dde8;
+  --card-bg: rgba(240, 248, 252, 0.95);
+  --card-border: #b8d8e8;
+  --muted: #5a7d8e;
+  --ink: #12272f;
+  --accent: #1a8fa8;
+  --danger: #c43c3c;
+  --tab-bg: #e0eff5;
+  --tab-border: #9fc3d3;
+  --tab-color: #1a3540;
+  --tab-active-bg: #d0eaf5;
+  --tab-active-border: #1a8fa8;
+  --input-bg: #f0f8fc;
+  --input-border: #9fc3d3;
+  --input-color: #12272f;
+  --label-color: #1e3d4a;
+  --btn-border: #1a8fa8;
+  --btn-from: #1a8fa8;
+  --btn-to: #157890;
+  --btn-color: #f0faff;
+  --ghost-bg: #e8f4fa;
+  --ghost-border: #9fc3d3;
+  --hint-color: #5a7d8e;
+  --result-bg: #e8f4fa;
+  --result-border: #9fc3d3;
+  --sep-color: #9fc3d3;
+}
